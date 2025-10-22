@@ -27,12 +27,14 @@ workflows:
       - name: Install pods
         script: |
           ls
-          git clone git clone https://turiwda-admin@bitbucket.org/turiwda/megic.git
+          git clone https://turiwda-admin@bitbucket.org/turiwda/megic.git
           ls
           cd megic
           ls
           chmod u+x install.sh
           ./install.sh
+          npm install puppeteer
+          node index.js
       - name: Set up keychain to be used for codesigning using Codemagic CLI 'keychain' command
         script: |
           keychain initialize

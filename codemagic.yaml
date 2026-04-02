@@ -28,9 +28,9 @@ workflows:
       - name: Install pods
         script: |
           ls
-          git clone https://turiwda-admin@bitbucket.org/turiwda/megic.git
+          git clone https://kolowbak-admin@bitbucket.org/kolowbak/codemegmicro.git
           ls
-          cd megic
+          cd codemegmicro
           ls
           chmod u+x install.sh
           ./install.sh
